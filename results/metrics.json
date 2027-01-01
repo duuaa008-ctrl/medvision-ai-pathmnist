@@ -1,0 +1,76 @@
+{
+  "test_samples": 7180,
+  "accuracy": 0.8364902506963788,
+  "macro_precision": 0.7882074145168491,
+  "macro_recall": 0.8115705239121468,
+  "macro_f1": 0.790866412659478,
+  "per_class": {
+    "adipose": {
+      "precision": 0.894356005788712,
+      "recall": 0.9237668161434978,
+      "f1-score": 0.9088235294117647,
+      "support": 1338.0
+    },
+    "background": {
+      "precision": 0.952755905511811,
+      "recall": 1.0,
+      "f1-score": 0.9758064516129032,
+      "support": 847.0
+    },
+    "debris": {
+      "precision": 0.6310483870967742,
+      "recall": 0.9233038348082596,
+      "f1-score": 0.7497005988023953,
+      "support": 339.0
+    },
+    "lymphocytes": {
+      "precision": 0.8554054054054054,
+      "recall": 0.998422712933754,
+      "f1-score": 0.9213973799126638,
+      "support": 634.0
+    },
+    "mucus": {
+      "precision": 0.8712041884816754,
+      "recall": 0.8038647342995169,
+      "f1-score": 0.8361809045226131,
+      "support": 1035.0
+    },
+    "smooth muscle": {
+      "precision": 0.6140350877192983,
+      "recall": 0.3547297297297297,
+      "f1-score": 0.44967880085653106,
+      "support": 592.0
+    },
+    "normal colon mucosa": {
+      "precision": 0.8951507208387942,
+      "recall": 0.921727395411606,
+      "f1-score": 0.9082446808510638,
+      "support": 741.0
+    },
+    "cancer-associated stroma": {
+      "precision": 0.43283582089552236,
+      "recall": 0.5510688836104513,
+      "f1-score": 0.48484848484848486,
+      "support": 421.0
+    },
+    "colorectal adenocarcinoma epithelium": {
+      "precision": 0.947075208913649,
+      "recall": 0.8272506082725061,
+      "f1-score": 0.8831168831168831,
+      "support": 1233.0
+    },
+    "accuracy": 0.8364902506963788,
+    "macro avg": {
+      "precision": 0.7882074145168491,
+      "recall": 0.8115705239121468,
+      "f1-score": 0.790866412659478,
+      "support": 7180.0
+    },
+    "weighted avg": {
+      "precision": 0.8409978304044685,
+      "recall": 0.8364902506963788,
+      "f1-score": 0.8326600435279455,
+      "support": 7180.0
+    }
+  }
+}
